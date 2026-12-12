@@ -150,7 +150,7 @@ I mostly enjoy taking raw ideas and turning them into working products that actu
 | **[Synapse Flow](https://github.com/aadibrly/Synapse-Flow)** | Multi-agent RAG and SQL assistant with document retrieval, reranking, and multi-LLM routing | `LangGraph` `LangChain` `ChromaDB` `Streamlit` |
 | **[English to Malayalam Translator](https://github.com/aadibrly/English-to-Malayalam-Translator)** | Neural machine translation model built with an Encoder-Decoder LSTM and Attention mechanism | `TensorFlow` `Keras` `Python` `NLP` |
 | **[Brain MRI Tumor Classifier](https://github.com/aadibrly/Brain_MRI_Tumor_Classifier)** | Deep learning computer vision model for detecting and classifying brain tumors from MRI scans | `TensorFlow` `OpenCV` `Python` `CNN` |
-| **[PROJECT 4]** | [Queued] | `[Tech]` `[Tech]` |
+
 
 </details>
 
